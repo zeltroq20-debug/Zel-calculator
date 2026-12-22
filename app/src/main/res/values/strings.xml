@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ZEL Calculator</string>
+    <string name="plugin_button_label">Formulas</string>
+    <string name="plugin_button_cd">Open Formulas and Settings plugin</string>
+    <string name="video_plugin_label">Videos</string>
+    <string name="video_plugin_cd">Open 8-second step-by-step video guides</string>
+    <string name="nav_electrical">Electrical</string>
+    <string name="nav_normal">Calculator</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_formulas">Formulas</string>
+    <string name="nav_settings">Settings</string>
+</resources>

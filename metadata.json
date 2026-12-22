@@ -1,0 +1,6 @@
+{
+  "name": "ZEL Calculator",
+  "description": "Mobile electrical and normal calculator featuring Ohm's Law, Power, AC 1-Phase/3-Phase, Energy, Voltage Drop, Resistor networks, a side plugin dock for formulas and settings, and a Videos folder of 8-second animated step-by-step guides for every function.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
